@@ -1,0 +1,3 @@
+ban=7.29
+dai=5126665
+moi=Hiện tên tác giả và số phiên bản|Tự kiểm tra và cài bản cập nhật|Tách, ghép file PDF
