@@ -1,3 +1,3 @@
-ban=7.30
-dai=5166799
-moi=Vẽ tay ngay trên trang Word, nét tự nắn thành hình chuẩn|Bấm chuột phải lên hình để AI chỉnh thành hình phẳng hoặc hình không gian|Câu báo rõ hơn khi kiểm tra cập nhật
+ban=7.34
+dai=5183235
+moi=Khoanh một khung quanh hình vẽ tay, AI chuyển cả hình cùng lúc|Bấm đúp vào điểm hoặc đường để tự đặt tên, bấm đúp vào tên để đổi|Chỉnh cỡ mọi công thức MathType trong tài liệu về cùng một cỡ|Xử lý đề: thêm lệnh xóa mức độ (NB), (TH), (VD), (VDC) ở mỗi câu
