@@ -4,7 +4,7 @@ Bộ công cụ cho Word và PowerPoint trên Windows, dành cho giáo viên To�
 
 **Tác giả:** GV. Lê Minh Du Tử
 
-**Tải về:** [DTToan-ban7.34.zip](https://raw.githubusercontent.com/dutuleminh81/dt-toan/main/DTToan-ban7.34.zip)
+**Tải về:** [DTToan-ban7.35.zip](https://raw.githubusercontent.com/dutuleminh81/dt-toan/main/DTToan-ban7.35.zip)
 
 ## Cài đặt
 

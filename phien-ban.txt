@@ -1,3 +1,3 @@
-ban=7.34
-dai=5183235
-moi=Khoanh một khung quanh hình vẽ tay, AI chuyển cả hình cùng lúc|Bấm đúp vào điểm hoặc đường để tự đặt tên, bấm đúp vào tên để đổi|Chỉnh cỡ mọi công thức MathType trong tài liệu về cùng một cỡ|Xử lý đề: thêm lệnh xóa mức độ (NB), (TH), (VD), (VDC) ở mỗi câu
+ban=7.35
+dai=5189803
+moi=Xử lý đề: thêm lệnh đưa câu nằm trong bảng về dạng bình thường, hình đặt bên cạnh câu
