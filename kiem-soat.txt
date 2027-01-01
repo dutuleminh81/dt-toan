@@ -1,0 +1,5 @@
+' DANH SACH KIEM SOAT NGUOI DUNG DT Math
+' che-do=chan : moi may deu dung duoc, TRU cac ma liet ke ben duoi (de khoa vai nguoi)
+' che-do=cho  : CHI nhung may co ma liet ke ben duoi moi duoc dung (duyet tung nguoi)
+' Moi dong duoi la mot MA MAY (8 ky tu). Dong bat dau bang ' hoac # la ghi chu.
+che-do=chan
